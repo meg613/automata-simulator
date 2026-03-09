@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Finite Automata Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>DFA / NFA Simulator</h1>
+
+<div class="container">
+
+<label>States (comma separated)</label>
+<input type="text" id="states" placeholder="q0,q1,q2">
+
+<label>Alphabet</label>
+<input type="text" id="alphabet" placeholder="0,1">
+
+<label>Start State</label>
+<input type="text" id="start">
+
+<label>Accepting States</label>
+<input type="text" id="accept">
+
+<label>Transitions (JSON format)</label>
+<textarea id="transitions">
+Example:
+{
+ "q0":{"0":"q0","1":"q1"},
+ "q1":{"0":"q2","1":"q0"},
+ "q2":{"0":"q1","1":"q2"}
+}
+</textarea>
+
+<label>Input String</label>
+<input type="text" id="inputString">
+
+<button onclick="simulate()">Run Simulation</button>
+
+<h2 id="result"></h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
